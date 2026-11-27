@@ -1,0 +1,22 @@
+
+# Gradle caches and generated files
+.gradle/
+**/build/
+
+# Local configuration and secrets
+local.properties
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+
+# Kotlin generated files
+.kotlin/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Generated APKs and AABs
+*.apk
+*.aab
